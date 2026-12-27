@@ -41,6 +41,6 @@ Always open to practical conversations around:
 - **Privacy-First Products & Packages:** Collaborations, feedback, or integrations across the [MDKVA](https://mdkva.com/) ecosystem.
 - **Purposeful Tech:** Discussions on clean architecture, digital minimalism, and human-centered design.
 
-[![Web](https://img.shields.io/badge/Web-4B5563?style=flat-square&logo=google-chrome&logoColor=white)](https://mdkdanyal.com/) [![MDKVA](https://img.shields.io/badge/MDKVA-E2C478?style=flat-square)](https://mdkva.com/) [![MDKTS](https://img.shields.io/badge/MDKTS-0B8AD9?style=flat-square)](https://mdkts.com/) [![Social](https://img.shields.io/badge/Social-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/danyalmdkayani/) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@mdkdanyal.com)
+[![Web](https://img.shields.io/badge/Web-4B5563?style=flat-square&logo=google-chrome&logoColor=white)](https://mdkdanyal.com/) [![MDKVA](https://img.shields.io/badge/MDKVA-E2C478?style=flat-square)](https://mdkva.com/) [![MDKTS](https://img.shields.io/badge/MDKTS-0B8AD9?style=flat-square)](https://mdkts.com/) [![Social](https://img.shields.io/badge/Social-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/danyalmdkayani/) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:danyal@mdkayani.com)
 
 > *"Clarity. Respect. Consistency."*
